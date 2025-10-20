@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Monkey D. Luffy и его накамы — One Piece</title>
+  <style>
+    :root{--accent:#ff4b3e;--dark:#0b1020;--muted:#6b7280;--card:#ffffff;}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,#f7fafc 0%, #eef2f7 100%); color:var(--dark);}
+    header{background:var(--card);border-bottom:1px solid #e6e9ef;padding:28px 20px;display:flex;gap:20px;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ff9a76);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+    .container{max-width:1100px;margin:28px auto;padding:0 18px}
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;align-items:start}
+    .card{background:var(--card);border-radius:14px;padding:18px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    h1{margin:0 0 6px;font-size:28px}
+    p.lead{color:var(--muted);margin-top:6px}
+    .profile img{width:100%;border-radius:10px;object-fit:cover}
+    .stats{display:flex;gap:12px;margin-top:12px}
+    .stat{background:#fbfbfe;padding:10px;border-radius:10px;text-align:center;flex:1}
+    .grid-nakama{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+    .nakama-card{display:flex;gap:12px;align-items:flex-start}
+    .nakama-card img{width:84px;height:84px;border-radius:10px;object-fit:cover;background:#f3f4f6}
+    .nakama-info h3{margin:0;font-size:16px}
+    .nakama-info p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:13px}
+    /* accordion */
+    .accordion{margin-top:12px}
+    .acc-item{border-radius:10px;overflow:hidden;border:1px solid #eef2f7}
+    .acc-title{display:flex;justify-content:space-between;padding:12px 14px;cursor:pointer;background:#fff}
+    .acc-body{padding:12px 14px;background:#fafafa;display:none}
+    .acc-title .chev{transition:transform .25s ease}
+    .acc-title.open .chev{transform:rotate(90deg)}
+    /* responsive */
+    @media (max-width:880px){.hero{grid-template-columns:1fr}.profile img{height:220px;object-fit:cover}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">L</div>
+      <div>
+        <div style="font-weight:800">Monkey D. Luffy</div>
+        <div style="font-size:13px;color:var(--muted)">Капитан пиратов Соломенной Шляпы</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#about">О персонаже</a>
+      <a href="#nakama">Накамы</a>
+      <a href="#abilities">Умения</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="card">
+        <h1 id="about">Monkey D. Luffy</h1>
+        <p class="lead">Лидeр и капитан команды "Соломенная Шляпа". Мечта — стать Королём Пиратов. Известен своей решительностью, преданностью друзьям и... эластичным телом после поедания Дьявольского плода.</p>
+
+        <div class="stats">
+          <div class="stat"><strong>Позиция</strong><div style="font-size:13px;color:var(--muted)">Капитан</div></div>
+          <div class="stat"><strong>Плод</strong><div style="font-size:13px;color:var(--muted)">Гому Гому (резиновый)</div></div>
+          <div class="stat"><strong>Цель</strong><div style="font-size:13px;color:var(--muted)">Стать Королём Пиратов</div></div>
+        </div>
+
+        <h2 style="margin-top:18px;font-size:18px">Краткая биография</h2>
+        <p style="color:var(--muted)">Родился в деревне Фуша. С ранних лет проявлял лидерские качества и большое чувство справедливости. После поедания Дьявольского плода его тело стало резиновым — это даёт ему уникальные боевые приёмы, но делает уязвимым к воде.</p>
+
+        <div class="accordion">
+          <div class="acc-item">
+            <div class="acc-title" data-target="acc1">
+              <div>Интересные факты</div>
+              <div class="chev">▶</div>
+            </div>
+            <div class="acc-body" id="acc1">
+              <ul style="margin:6px 0 0 18px;color:var(--muted)">
+                <li>Носит соломенную шляпу — символ его обещания.</li>
+                <li>Очень сильная воля; никогда не оставит друга в беде.</li>
+                <li>Его бои часто основаны на креативном использовании резиновых свойств тела.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card profile">
+        <!-- Placeholder image: замените ссылку на картинку при желании -->
+        <img src="https://via.placeholder.com/640x420?text=Luffy+Image" alt="Monkey D. Luffy">
+        <h3 style="margin-top:12px">Быстрая карточка</h3>
+        <p style="color:var(--muted);margin-top:6px">Любит мясо, приключения и своих накам. Яркий, простой и харизматичный капитан.</p>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <button onclick="alert('Это демо-кнопка — замените на реальную функциональность')">Подробнее</button>
+          <button onclick="location.href='#nakama'">Посмотреть накам</button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="nakama" style="margin-top:20px">
+      <h2>Накамы — Пираты Соломенной Шляпы</h2>
+      <p class="lead">Краткие карточки с основными членами экипажа и их ролями.</p>
+
+      <div class="grid-nakama">
+        <!-- Example nakama card; дублируется для каждого члена экипажа -->
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Zoro" alt="Roronoa Zoro">
+          <div class="nakama-info">
+            <h3>Roronoa Zoro — Мечник</h3>
+            <p>Мечник команды; мечтает стать лучшим мечником в мире. Спокоен и невероятно силён.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Nami" alt="Nami">
+          <div class="nakama-info">
+            <h3>Nami — Навигатор</h3>
+            <p>Отличный навигатор и картограф; отвечает за маршрут и финансы команды.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Usopp" alt="Usopp">
+          <div class="nakama-info">
+            <h3>Usopp — Снайпер</h3>
+            <p>Мастер снайперских приёмов и изобретатель. Часто поднимает боевой дух команды.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Sanji" alt="Sanji">
+          <div class="nakama-info">
+            <h3>Sanji — Повар</h3>
+            <p>Шеф-повар и боец ногами. Обеспечивает экипаж едой и защитой.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Chopper" alt="Chopper">
+          <div class="nakama-info">
+            <h3>Chopper — Доктор</h3>
+            <p>Доктор экипажа, врач и милый помощник. Может менять форму благодаря своему Плоду.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Robin" alt="Robin">
+          <div class="nakama-info">
+            <h3>Nico Robin — Археолог</h3>
+            <p>Археолог, изучает историю мира и "Век пустоты". Очень спокойна и умна.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Franky" alt="Franky">
+          <div class="nakama-info">
+            <h3>Franky — Корабел</h3>
+            <p>Корабел и кибер-кузнец команды. Построил и ремонтирует корабль.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Brook" alt="Brook">
+          <div class="nakama-info">
+            <h3>Brook — Музыкант</h3>
+            <p>Музыкант и мечник-скелет. Придаёт духа и юмора экипажу.</p>
+          </div>
+        </div>
+
+        <div class="card nakama-card">
+          <img src="https://via.placeholder.com/220x220?text=Jinbe" alt="Jinbe">
+          <div class="nakama-info">
+            <h3>Jinbe — Ученый/Навыки боя</h3>
+            <p>Мощный боец и бывший член других пиратских фракций. Помогает в навигации и бою.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="abilities" style="margin-top:20px">
+      <h2>Умения и приёмы</h2>
+      <p class="lead">Коротко о самых известных техниках Luffy.</p>
+      <ul style="color:var(--muted)">
+        <li><strong>Гому Гому но —</strong> использование резинового тела: растягивание конечностей, отскок атак.</li>
+        <li><strong>Gear Second —</strong> временное увеличение скорости и силы.</li>
+        <li><strong>Gear Third —</strong> увеличение части тела для мощных ударов.</li>
+        <li><strong>Gear Fourth —</strong> сочетание резины и хаки для усиления атак и защиты.</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    Сделано с ❤️ — демо-страница. Замените изображения и тексты при необходимости.
+  </footer>
+
+  <script>
+    // Аккордеон
+    document.querySelectorAll('.acc-title').forEach(el=>{
+      el.addEventListener('click', ()=>{
+        const targetId = el.getAttribute('data-target');
+        const body = document.getElementById(targetId);
+        const isOpen = el.classList.contains('open');
+        document.querySelectorAll('.acc-title').forEach(x=>x.classList.remove('open'));
+        document.querySelectorAll('.acc-body').forEach(b=>b.style.display='none');
+        if(!isOpen){ el.classList.add('open'); body.style.display='block'; }
+      })
+    })
+  </script>
+</body>
+</html>
